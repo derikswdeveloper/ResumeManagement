@@ -1,0 +1,26 @@
+.sticky-page-header {
+  position: sticky;
+  top: 0px;      
+  z-index: 150;  
+  left: 0;
+  right: 0;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075);
+  transition: left 0.3s ease-in-out; 
+
+}
+
+.sticky-page-header-content {
+  padding: 1rem 1.5rem; 
+
+}
+
+.vertical-header {
+  writing-mode: vertical-rl; /* simpler than rotate */
+  transform: rotate(180deg);  /* flips text for top-to-bottom reading */
+  white-space: nowrap;
+  text-align: center;
+  vertical-align: bottom;
+  padding: 5px 2px;
+  min-height: 120px;          /* reserve space for text */
+}

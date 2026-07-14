@@ -1,0 +1,8 @@
+#BACKEND GITIGNORE
+
+node_modules/
+.env
+/.env
+*.log
+dist/
+build/

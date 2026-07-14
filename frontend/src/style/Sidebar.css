@@ -1,0 +1,22 @@
+/* Sidebar.css */
+.sidebar-link {
+  padding: 10px 15px;
+  margin: 5px 0;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.sidebar-link:hover {
+  /* background-color: rgba(255, 255, 255, 0.1); */
+    background-color: rgba(255, 255, 255, 0.1);
+
+}
+
+/* Style for the active link */
+.sidebar-link.active {
+  background-color: rgba(255, 255, 255, 0.2) !important;  
+  font-weight: bold;
+}
+
+
+ 
